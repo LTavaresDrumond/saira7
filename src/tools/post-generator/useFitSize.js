@@ -16,7 +16,9 @@ export default function useFitSize(ref, proporcao, soLargura) {
       let w = cw;
       if (!soLargura && ch > 0) w = Math.min(cw, ch / proporcao);
       w = Math.max(0, Math.floor(w));
-      setTam((t) => (t.w === w ? t : { w, h: Math.round(w * proporcao) }));
+      const h = Math.round(w * proporcao);
+      // compara largura E altura: ao trocar feed ↔ stories a largura fica igual e só a altura muda
+      setTam((t) => (t.w === w && t.h === h ? t : { w, h }));
     };
     medir();
     const ro = new ResizeObserver(medir);

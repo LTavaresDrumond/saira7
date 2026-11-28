@@ -11,8 +11,11 @@ import {
  * Acréscimos (não existem na referência):
  *  - fundos sem foto "escuro" (Noite) e "gradiente" (Rio: Noite → Petróleo), com texto Areia;
  *  - modelo com foto ainda sem foto: usa o fundo Noite (dá para exportar mesmo assim);
- *  - `estado.offsets`: deslocamento de cada camada em % da largura/altura da peça.
- * Com offsets vazios e os fundos da referência, a peça sai igual à da referência.
+ *  - `estado.offsets`: deslocamento de cada camada em % da largura/altura da peça;
+ *  - a faixa das 7 cores acompanha o texto em todos os templates (texto em cima → faixa no topo;
+ *    texto embaixo → na base). Na referência, sem foto a faixa ficava sempre na base.
+ * Com offsets vazios, a peça sai igual à da referência (exceto essa faixa nos templates sem foto
+ * com texto em cima).
  *
  * recursos: { foto: imagem/canvas escolhido ou null, passaros: { tracoAreia, colorido, coloridoAreia } }
  * Retorna: { W, H, camadas: { logo, chapeu, titulo, sub, rodape } (caixas em px da peça),
@@ -79,8 +82,8 @@ export function drawPost(canvas, estado, recursos) {
     ctx.fillRect(0, 0, W, H);
   }
 
-  // faixa das 7 cores: no topo com foto e texto em cima; na base nos demais casos
-  const faixaNoTopo = comFoto && topo;
+  // faixa das 7 cores: acompanha o texto (em cima → topo; embaixo → base), com ou sem foto
+  const faixaNoTopo = topo;
   const fy = faixaNoTopo ? 0 : H - FAIXA_ALTURA;
   FAIXA.forEach((c, i) => {
     ctx.fillStyle = c;
