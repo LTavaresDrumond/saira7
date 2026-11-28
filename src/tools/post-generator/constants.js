@@ -7,6 +7,8 @@ export const AREIA = '#F7F3EA';
 export const NOITE = '#02202C';
 export const PETROLEO = '#027483';
 export const TURQUESA = '#0390A1'; // chapéu no fundo escuro (Petróleo some sobre Noite)
+// Fundo "Rio": degradê sutil Noite → Petróleo, na diagonal (texto Areia)
+export const GRADIENTE_RIO = ['#02202C', '#03404c', '#027483'];
 export const FAIXA = ['#0261B3', '#027483', '#0390A1', '#6EAA40', '#FBAC02', '#E35E0C', '#563C7E'];
 export const PLACEHOLDER_BG = '#e4ded0';
 export const PLACEHOLDER_TXT = '#7a8a90';
@@ -40,9 +42,24 @@ export const ESTILOS = {
   grande: { titulo: 150, sub: 46 },
 };
 
+// Camadas que podem ser arrastadas na prévia (da que fica por cima para a de baixo)
+export const CAMADAS = ['logo', 'rodape', 'sub', 'titulo', 'chapeu'];
+
+// Templates da identidade: trocam o fundo (e a posição do texto, nos com foto)
+export const TEMPLATES = [
+  { id: 'foto-topo', rotulo: 'Foto · texto em cima', fundo: 'foto', topo: true },
+  { id: 'foto-base', rotulo: 'Foto · texto embaixo', fundo: 'foto', topo: false },
+  { id: 'areia', rotulo: 'Areia', fundo: 'claro' },
+  { id: 'noite', rotulo: 'Noite', fundo: 'escuro' },
+  { id: 'rio', rotulo: 'Rio (degradê)', fundo: 'gradiente' },
+];
+
+// Enquadramento padrão da foto (o "Redefinir" volta para cá)
+export const ENQUADRAMENTO_PADRAO = { posX: 50, posY: 100, zoom: 100 };
+
 // Valores iniciais (o primeiro uso já mostra um exemplo bom)
 export const ESTADO_INICIAL = {
-  fundo: 'foto', // 'foto' | 'claro' (sem foto, Areia) | 'escuro' (sem foto, Noite)
+  fundo: 'foto', // 'foto' | 'claro' (Areia) | 'escuro' (Noite) | 'gradiente' (Rio: Noite → Petróleo)
   topo: true, // texto em cima (A-topo) ou embaixo (A)
   story: false, // feed 4:5 ou stories 9:16
   estilo: 'so', // 'so' | 'sub' | 'grande'
@@ -55,4 +72,7 @@ export const ESTADO_INICIAL = {
   titulo: 'Até 20\npessoas.',
   sub: '',
   rodape: 'Sítio Saíra Sete Cores',
+  // Deslocamento de cada camada arrastada, em % da largura (x) e da altura (y) da peça.
+  // Ex.: { logo: { x: -5, y: 2 } }. Vazio = posição padrão do template.
+  offsets: {},
 };
