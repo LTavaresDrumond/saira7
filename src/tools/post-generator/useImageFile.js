@@ -46,5 +46,7 @@ export default function useImageFile() {
     }
   }, []);
 
-  return { foto, lendo, erro, escolher };
+  const limpar = useCallback(() => { setFoto(null); setErro(null); }, []);
+
+  return { foto, lendo, erro, escolher, limpar };
 }
