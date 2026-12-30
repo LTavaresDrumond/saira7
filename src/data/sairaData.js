@@ -57,7 +57,7 @@ export const sairaData = {
     {
       value: "Até 23",
       label: "Hóspedes em Camas",
-      subtext: "Casa Antiga + Casa Nova (+ camping)",
+      subtext: "Casa 1 + Casa 2",
       icon: "Bed",
     },
     {
@@ -76,7 +76,7 @@ export const sairaData = {
   accommodations: {
     rusticHouse: {
       id: "casa-antiga",
-      title: "Casa Antiga (Principal Rústica)",
+      title: "Casa 1 (Rústica)",
       subtitle: "Aconchego histórico, paredes de tijolo aparente e convivência integrada à natureza",
       capacity: "Ideal para famílias e grupos",
       image: "/images/casaantiga/casa1.jpg",
@@ -92,14 +92,14 @@ export const sairaData = {
     },
     annexSuites: {
       id: "casa-nova",
-      title: "Casa Nova (Edifício de Suítes)",
+      title: "Casa 2 (Suítes Sol, Estrela e Lua)",
       subtitle: "Suítes completas, modernas, com privacidade e vista panorâmica para o vale",
       capacity: "3 Suítes Independentes",
       image: "/images/casanova/quarto1.jpg",
       secondaryImage: "/images/casanova/quartosol-1.jpg",
       details: [
         "3 suítes completas, amplas e arejadas com banheiro privativo individual",
-        "Quartos temáticos (Quarto Sol, Quarto Estrela) com acabamento confortável",
+        "Suítes temáticas (Sol, Estrela e Lua) com acabamento confortável",
         "Entradas independentes proporcionando total privacidade aos hóspedes",
         "Janelas amplas voltadas para a copa das árvores e o verde do sítio",
         "Integração harmônica com as áreas de convivência e jardins floridos",
@@ -202,19 +202,19 @@ export const sairaData = {
     { title: "Interior da Oca", category: "Oca & Eventos", src: "/images/eventos/oca3.jpg" },
     { title: "Entrada dos Eventos", category: "Oca & Eventos", src: "/images/eventos/entrada1.jpg" },
     
-    // Casa Antiga & Convivência
-    { title: "Casa Antiga - Fachada Rústica", category: "Casa Antiga", src: "/images/casaantiga/casa1.jpg" },
-    { title: "Casa Antiga - Varanda & Tijolos", category: "Casa Antiga", src: "/images/casaantiga/casa2.jpg" },
+    // Casa 1 & Convivência
+    { title: "Casa 1 - Fachada Rústica", category: "Casa 1", src: "/images/casaantiga/casa1.jpg" },
+    { title: "Casa 1 - Varanda & Tijolos", category: "Casa 1", src: "/images/casaantiga/casa2.jpg" },
     { title: "Churrasqueira & Gourmet", category: "Convivência", src: "/images/convivencia/churrasqueira.jpg" },
     { title: "Área de Convivência", category: "Convivência", src: "/images/convivencia/convivencia.jpg" },
     { title: "Horta Orgânica Cultivada", category: "Convivência", src: "/images/convivencia/horta1.jpg" },
     { title: "Jabuticabeira Centenária", category: "Convivência", src: "/images/convivencia/jabuticabeira.jpg" },
 
-    // Casa Nova & Quartos
-    { title: "Casa Nova - Suíte Confortável", category: "Casa Nova", src: "/images/casanova/quarto1.jpg" },
-    { title: "Casa Nova - Quarto Sol", category: "Casa Nova", src: "/images/casanova/quartosol-1.jpg" },
-    { title: "Entrada Quarto Estrela", category: "Casa Nova", src: "/images/casanova/entradaquartoestrela.jpg" },
-    { title: "Quarto Estrela - Apoio", category: "Casa Nova", src: "/images/casanova/quartoestrelacozinha.jpg" },
+    // Casa 2 & Quartos
+    { title: "Casa 2 - Suíte Confortável", category: "Casa 2", src: "/images/casanova/quarto1.jpg" },
+    { title: "Casa 2 - Suíte Sol", category: "Casa 2", src: "/images/casanova/quartosol-1.jpg" },
+    { title: "Entrada Suíte Estrela", category: "Casa 2", src: "/images/casanova/entradaquartoestrela.jpg" },
+    { title: "Suíte Estrela - Apoio", category: "Casa 2", src: "/images/casanova/quartoestrelacozinha.jpg" },
 
     // Rio Macaé
     { title: "Banho no Rio Macaé", category: "Rio Macaé", src: "/images/natureza/rio-banho.jpg" },
@@ -233,11 +233,11 @@ export const sairaData = {
   faqs: [
     {
       question: "Quantas pessoas o sítio comporta para hospedagem e eventos?",
-      answer: "Para eventos e encontros diurnos (day use), acomodamos confortavelmente até 100 pessoas na Oca Carukango. Para pernoite/hospedagem, são até 23 pessoas em camas (distribuídas na Casa Antiga e na Casa Nova), com possibilidade adicional de sofás e área de camping para barracas.",
+      answer: "Para eventos e encontros diurnos (day use), acomodamos confortavelmente até 100 pessoas na Oca Carukango. Para pernoite/hospedagem, são até 23 pessoas em camas (distribuídas na Casa 1 e na Casa 2), além do sofá da sala.",
     },
     {
-      question: "Como funciona a divisão das casas (Casa Antiga e Casa Nova)?",
-      answer: "A Casa Antiga é a sede principal, charmosa e rústica, com 3 quartos (2 suítes + 1 quarto com banheiro ao lado), sala de TV, cozinha, fogão a lenha, churrasqueira e piscina privativa. A Casa Nova conta com 3 suítes amplas e independentes (como Quarto Sol e Quarto Estrela), perfeitas para mais privacidade.",
+      question: "Como funciona a divisão das casas (Casa 1 e Casa 2)?",
+      answer: "A Casa 1 é a sede principal, charmosa e rústica, com 3 quartos (2 suítes + 1 quarto com banheiro ao lado), sala de TV, cozinha, fogão a lenha, churrasqueira e piscina privativa. A Casa 2 conta com 3 suítes amplas e independentes (Sol, Estrela e Lua), perfeitas para mais privacidade.",
     },
     {
       question: "Como funciona a cozinha para eventos e grupos grandes?",

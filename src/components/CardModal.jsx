@@ -52,7 +52,7 @@ export default function CardModal({ title, icon: Icon, isOpen, onClose, cardIds,
   if (!isOpen) return null;
 
   // Trilha: o 1º item é o próprio card (usa o título); os seguintes são telas
-  // internas com nome próprio ({ id, label }, ex.: "Casa Antiga").
+  // internas com nome próprio ({ id, label }, ex.: "Casa 1").
   const breadcrumbs = nav?.breadcrumbs?.length ? nav.breadcrumbs : [activeCardId];
   const crumbLabel = (crumb, idx) => (idx === 0 ? title : crumb?.label ?? String(crumb));
 

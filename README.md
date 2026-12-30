@@ -9,15 +9,15 @@ Website e landing page oficial para divulgação e locação do **Sítio Saíra 
 ## 🌿 Visão Geral & Capacidades
 
 - **Capacidade para Eventos (Day Use / Celebrações / Retiros):** até **100 pessoas**
-- **Capacidade para Hospedagem / Pernoite:** até **23 pessoas em camas** confortavelmente (+ sofás e ampla área verde para barracas/camping)
+- **Capacidade para Hospedagem / Pernoite:** até **23 pessoas em camas** confortavelmente (+ sofá da sala)
 
 ### 🏡 Estrutura e Acomodações (6 quartos no total)
-1. **Casa Principal Rústica:**
+1. **Casa 1 (rústica):**
    - 3 quartos (2 suítes + 1 quarto com banheiro ao lado)
    - Sala de TV aconchegante e sala de estar
    - Cozinha completa
    - Área externa privativa com churrasqueira e piscina
-2. **Edifício Anexo de Acomodações:**
+2. **Casa 2 (suítes Sol, Estrela e Lua):**
    - 3 suítes completas (quarto e banheiro privativo)
 
 ### 🍲 Espaço Gourmet & Culinária
@@ -30,7 +30,7 @@ Website e landing page oficial para divulgação e locação do **Sítio Saíra 
 - **Rio Macaé** cortando a entrada da propriedade com poço / piscina natural para banho
 - Horta orgânica natural cultivada no sítio
 - Reserva de **Mata Atlântica preservada** nos fundos
-- Ampla área verde gramada para atividades, descanso e camping
+- Ampla área verde gramada para atividades e descanso
 
 ### 🏛️ Espaço de Eventos
 - **A Oca:** espaço coberto e aberto com piso e teto adequados para celebrações, casamentos, retiros, workshops, vivências e aulas ao ar livre de educação ambiental.

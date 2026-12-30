@@ -2,7 +2,7 @@ import React from 'react';
 import { GraduationCap, Palette, Leaf, Users, Sparkles, Compass } from 'lucide-react';
 
 const offerings = [
-  { icon: Users, title: 'Hospedagem para Grupos', desc: 'Até 23 pessoas em camas, com espaço adicional para camping.' },
+  { icon: Users, title: 'Hospedagem para Grupos', desc: 'Até 23 pessoas em camas, na Casa 1 e na Casa 2.' },
   { icon: GraduationCap, title: 'Escola de Agroecologia', desc: 'Educação ambiental integrada à natureza com vivências práticas.' },
   { icon: Sparkles, title: 'Eventos, Retiros e Casamentos', desc: 'Na Oca Carukango, para até 100 pessoas com infraestrutura completa.' },
   { icon: Leaf, title: 'Educação com a Natureza', desc: 'Cursos de permacultura, botânica e vivências ecológicas.' },

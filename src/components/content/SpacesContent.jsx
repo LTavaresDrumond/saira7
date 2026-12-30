@@ -12,8 +12,8 @@ import { useNavigation, cardFromHash, normalizeHash } from '../NavigationContext
 import GalleryContent from './GalleryContent';
 
 const SUBSPACES = [
-  { id: 'rustic',      icon: Home,     label: 'Casa Antiga',    subtitle: '2 suítes, 1 quarto anexo, cozinha e sala', image: '/images/casaantiga/casa1.jpg' },
-  { id: 'annex',       icon: Hotel,    label: 'Casa Nova',      subtitle: '3 suítes confortáveis', image: '/images/casanova/quartosol-1.jpg' },
+  { id: 'rustic',      icon: Home,     label: 'Casa 1',         subtitle: '2 suítes, 1 quarto anexo, cozinha e sala', image: '/images/casaantiga/casa1.jpg' },
+  { id: 'annex',       icon: Hotel,    label: 'Casa 2',         subtitle: '3 suítes confortáveis', image: '/images/casanova/quartosol-1.jpg' },
   { id: 'oca',         icon: Sparkles, label: 'Oca Carukango',  subtitle: 'Espaço hexagonal para até 100 pessoas', image: '/images/eventos/oca1.jpg' },
   { id: 'convivencia', icon: Coffee,   label: 'Convivência',    subtitle: 'Área gourmet, churrasqueira e lounge', image: '/images/convivencia/churrasqueira.jpg' },
 ];
@@ -167,7 +167,7 @@ export default function SpacesContent() {
     return () => window.removeEventListener('popstate', syncTab);
   }, []);
 
-  // A tela interna (Casa Antiga, Oca…) segue a trilha do topo do modal:
+  // A tela interna (Casa 1, Oca…) segue a trilha do topo do modal:
   // tocar em "Espaços & Fotos" na trilha volta para a lista.
   const activeSubspace = tab === 'espacos' ? nav?.breadcrumbs?.[1]?.id ?? null : null;
 

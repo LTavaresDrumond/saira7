@@ -98,7 +98,7 @@ export function NavigationProvider({ children }) {
   }, []);
 
   // Trilha do modal: [idDoCard, { id, label }, …] — o 1º item é o card aberto,
-  // os seguintes são telas internas (ex.: { id: 'rustic', label: 'Casa Antiga' }).
+  // os seguintes são telas internas (ex.: { id: 'rustic', label: 'Casa 1' }).
   const pushBreadcrumb = useCallback((crumb) => {
     setBreadcrumbs((prev) => [...prev, crumb]);
   }, []);
